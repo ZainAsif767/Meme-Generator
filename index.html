@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Punchline — Meme Generator</title>
+    <meta name="theme-color" content="#ebe7fb" />
+    <meta
+      name="description"
+      content="Make a meme with Punchline. Pick a template or upload a photo, set your captions and download a PNG."
+    />
+    <meta property="og:title" content="Punchline — Meme Generator" />
+    <meta
+      property="og:description"
+      content="Pick a photo, add your punchline and download a PNG."
+    />
+    <meta property="og:image" content="/social.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/face.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main class="message">
+        <img width="60" height="60" src="/face.svg" alt="" />
+        <h1>Punchline — Meme Generator</h1>
+        <p>Turn on JavaScript to pick a photo, edit captions and download your meme.</p>
+        <figure>
+          <b>I FIXED THE BUG</b>
+          <img
+            width="360"
+            src="/templates/1533738363-b7f9aef128ce.jpg"
+            alt="Cat in mirrored sunglasses"
+          />
+          <b>BY DELETING THE FEATURE</b>
+        </figure>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

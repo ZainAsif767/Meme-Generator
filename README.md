@@ -1,21 +1,26 @@
-# Meme Generator 
+# Punchline
 
-This meme generator is made with basic understanding of React.useState, React.useEffect , hooks and how API's are called 
-and save in a proper manner. However, a lot more functionality can be added in this project.
+A browser-based meme editor by [Zain Asif](https://github.com/ZainAsif767). Pick a photo or upload your own, edit the captions and typography, then download a PNG.
 
-### Screenshot
+![Punchline editor with a sample cat meme](public/social.png)
 
-![image](https://user-images.githubusercontent.com/98703238/211212149-25eee675-e46d-428d-8185-93e075940a63.png)
+## Run it
 
+With Node 24 installed, run `npm ci` followed by `npm run dev`. Run `npm test` to check the layout helpers and `npm run lint` for ESLint. `npm run build` type-checks the project and generates a static site in `build/`. Host that directory at the site root.
 
+## How it works
 
-### Links
+The original React project fetched a new list of meme images on every render. This version starts with bundled photos so editing works without a template service. The **More** button requests additional templates from Imgflip, then reuses the list during that session. Personal uploads stay in the browser.
 
-- Solution URL: [Solution](https://github.com/ZainAsif767/Meme-Generator)
-- Live Site URL: [Click here](https://memegenonreact.netlify.app/)
+React and TypeScript manage the editing controls. A single Canvas renderer draws the photo and fits each caption to the image. The PNG comes from the preview canvas itself. CSS scales the on-screen preview while the exported pixels retain the image’s aspect ratio.
 
-## Author
+## Image sources
 
-- Website - [Zain Asif](www.github.com/zainasif767)
-- Frontend Mentor - [@zainasif767](https://www.frontendmentor.io/profile/ZainAsif767)
-- LinkedIn - [Zain Asif](https://www.linkedin.com/in/zain-asif-614337233)
+The six starter photos are from [Unsplash](https://unsplash.com/license). Each filename keeps the source identifier. Use your own or appropriately licensed material when sharing creations.
+
+- [Photo 1514888286974-6c03e2ca1dba](https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba)
+- [Photo 1517849845537-4d257902454a](https://images.unsplash.com/photo-1517849845537-4d257902454a)
+- [Photo 1518717758536-85ae29035b6d](https://images.unsplash.com/photo-1518717758536-85ae29035b6d)
+- [Photo 1533738363-b7f9aef128ce](https://images.unsplash.com/photo-1533738363-b7f9aef128ce)
+- [Photo 1573865526739-10659fec78a5](https://images.unsplash.com/photo-1573865526739-10659fec78a5)
+- [Photo 1587300003388-59208cc962cb](https://images.unsplash.com/photo-1587300003388-59208cc962cb)
